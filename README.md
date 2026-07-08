@@ -75,16 +75,7 @@ I collaborate, take feedback well, and ship things that work.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SamuDev64&show_icons=true&theme=tokyonight&hide_border=true&bg_color=14121F&title_color=A78BFA&icon_color=5EE6D0&text_color=ECE9F5" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamuDev64&layout=compact&theme=tokyonight&hide_border=true&bg_color=14121F&title_color=A78BFA&text_color=ECE9F5" />
-
-<br>
-
 <img src="https://streak-stats.demolab.com?user=SamuDev64&theme=tokyonight&hide_border=true&background=14121F&ring=A78BFA&fire=5EE6D0&currStreakLabel=A78BFA" height="165" />
-
-<br>
-
-<img src="https://github-profile-trophy.vercel.app/?username=SamuDev64&theme=onedark&no-frame=true&column=7&margin-w=8&margin-h=8" />
 
 </div>
 
